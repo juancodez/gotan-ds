@@ -1,0 +1,6 @@
+node_modules/
+storybook/node_modules/
+storybook/storybook-static/
+storybook/src/tokens/tokens.css
+*.local
+.DS_Store
